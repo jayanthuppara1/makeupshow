@@ -1,0 +1,98 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "XtSHboRbi5uKGCZdFOnFb"
+uri = "file://artifacts/portfolio/public/images/bridal-1.png"
+type = "image"
+title = "Bridal makeup gold and red"
+
+[[generated]]
+id = "AfntfQHdHVEoTKjuOY8-b"
+uri = "file://artifacts/portfolio/public/images/bridal-2.png"
+type = "image"
+title = "Bridal makeup traditional glow"
+
+[[generated]]
+id = "YIRac6ZlHocUFpoDO0RH1"
+uri = "file://artifacts/portfolio/public/images/bridal-3.png"
+type = "image"
+title = "Bridal heavy jewelry look"
+
+[[generated]]
+id = "KPxDonzCu29sXty9qLiBW"
+uri = "file://artifacts/portfolio/public/images/bridal-4.png"
+type = "image"
+title = "Bridal soft glam profile"
+
+[[generated]]
+id = "XFcWHTRtQw0QuiuNqTXAe"
+uri = "file://artifacts/portfolio/public/images/sangeet-1.png"
+type = "image"
+title = "Sangeet glam night look"
+
+[[generated]]
+id = "51q5Lie4CRgIOvPMI_KQ3"
+uri = "file://artifacts/portfolio/public/images/sangeet-2.png"
+type = "image"
+title = "Sangeet bold eyes nude lips"
+
+[[generated]]
+id = "Lqds8h7NF2T7n9iCoLsVb"
+uri = "file://artifacts/portfolio/public/images/sangeet-3.png"
+type = "image"
+title = "Sangeet contemporary chic"
+
+[[generated]]
+id = "z95xqQ5C8KzTuDIdQnSYK"
+uri = "file://artifacts/portfolio/public/images/mehendi-1.png"
+type = "image"
+title = "Mehendi day soft dewy makeup"
+
+[[generated]]
+id = "MvQ_xtIDtrA0dOb_Cmjl9"
+uri = "file://artifacts/portfolio/public/images/mehendi-2.png"
+type = "image"
+title = "Mehendi colorful floral look"
+
+[[generated]]
+id = "exAlsgyKqsMl-ibdH8mHK"
+uri = "file://artifacts/portfolio/public/images/mehendi-3.png"
+type = "image"
+title = "Mehendi fresh minimalist base"
+
+[[generated]]
+id = "7ydPEJ-3bHNGCkYPHPlbY"
+uri = "file://artifacts/portfolio/public/images/engagement-1.png"
+type = "image"
+title = "Engagement rose gold soft makeup"
+
+[[generated]]
+id = "PNbP0mgUWInr-1VelUnk7"
+uri = "file://artifacts/portfolio/public/images/engagement-2.png"
+type = "image"
+title = "Engagement elegant warm glow"
+
+[[generated]]
+id = "OJd8apPMI98F7B0XKmNI5"
+uri = "file://artifacts/portfolio/public/images/engagement-3.png"
+type = "image"
+title = "Engagement classic modern look"
+
+[[generated]]
+id = "S3-QVUkTdKgv_uMWfgKRQ"
+uri = "file://artifacts/portfolio/public/images/editorial-1.png"
+type = "image"
+title = "Editorial bold artistic makeup"
+
+[[generated]]
+id = "QwCCeC8czUb8fAM9Qdem5"
+uri = "file://artifacts/portfolio/public/images/editorial-2.png"
+type = "image"
+title = "Editorial monochromatic mood"
+
+[[generated]]
+id = "0eN7n7m3RcjreFJQlMcqp"
+uri = "file://artifacts/portfolio/public/images/editorial-3.png"
+type = "image"
+title = "Editorial glowing skin abstract"
